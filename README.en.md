@@ -2,6 +2,8 @@
 
 [繁體中文](README.md) | [English](README.en.md)
 
+> Maintained fork of [`kevintsai1202/muse-find-a-way`](https://github.com/kevintsai1202/muse-find-a-way) (MIT License). See [`FORK.md`](FORK.md), [`docs/DIVERGENCE.md`](docs/DIVERGENCE.md), and [`REVIEW.md`](REVIEW.md) for fork governance and verification.
+
 When Muse gets blocked by a website, it shouldn't hand the work straight back to you.
 
 We (Sanshao Tech) tested Muse with and without this skill on 24 everyday tasks (2026-12-11, single run, results may vary).

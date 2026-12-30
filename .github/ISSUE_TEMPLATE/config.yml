@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 本 fork 維護層貢獻說明
+    url: https://github.com/SanHsien/muse-find-a-way/blob/main/CONTRIBUTING.md
+    about: Windows gate、維護工具、CI 與治理文件問題看這裡。
+  - name: 安全問題私下回報（本 fork）
+    url: https://github.com/SanHsien/muse-find-a-way/security/advisories/new
+    about: 漏洞、憑證或敏感資料問題請勿建立公開 Issue。
+  - name: 上游原始專案
+    url: https://github.com/kevintsai1202/muse-find-a-way
+    about: 技能內容問題請參考或回報原作者。

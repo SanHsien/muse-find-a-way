@@ -1,0 +1,8 @@
+# Fork maintenance
+.venv/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+upstream-review-report.md
+dependency-freshness-report.md

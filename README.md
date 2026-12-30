@@ -2,6 +2,8 @@
 
 [繁體中文](README.md) | [English](README.en.md)
 
+> 本倉庫 fork 自 [`kevintsai1202/muse-find-a-way`](https://github.com/kevintsai1202/muse-find-a-way)（MIT License），保留上游全文與 Git 歷史。維護差異見 [`FORK.md`](FORK.md)、[`docs/DIVERGENCE.md`](docs/DIVERGENCE.md) 與 [`REVIEW.md`](REVIEW.md)。
+
 讓 Muse 被網站擋住時，別一擋就把工作交回給你。
 
 我們（三少科技）用 24 道一般人常見的任務，實測了 Muse 裝這個技能前後的表現（2026-12-11，單次執行，有隨機性）。

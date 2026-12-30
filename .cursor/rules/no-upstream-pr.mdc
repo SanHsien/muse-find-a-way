@@ -1,0 +1,6 @@
+---
+description: PR and push strictly target SanHsien/muse-find-a-way
+alwaysApply: true
+---
+
+本倉庫為 fork `SanHsien/muse-find-a-way`（上游 `kevintsai1202/muse-find-a-way`）。所有 commit、push 與 PR 一律僅指向 `SanHsien/muse-find-a-way`，禁止對上游開 PR 或推送。
